@@ -28,7 +28,7 @@ dev = [
 security = [
     "pip-tools>=7.5.0",
     "pip-audit>=2.7.3",
-    "filelock>=4.2.4",
+    "filelock>=4.3.0",
 ]
 
 [tool.pytest.ini_options]
